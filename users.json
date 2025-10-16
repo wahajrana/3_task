@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Khan",
+    "email": "ayesha.k@example.com",
+    "role": "Admin"
+  },
+  {
+    "id": 2,
+    "name": "Bilal Ahmed",
+    "email": "bilal.a@example.com",
+    "role": "Editor"
+  },
+  {
+    "id": 3,
+    "name": "Sadia Noor",
+    "email": "sadia.n@example.com",
+    "role": "Viewer"
+  },
+  {
+    "id": 4,
+    "name": "Omar Farooq",
+    "email": "omar.f@example.com",
+    "role": "Editor"
+  },
+  {
+    "id": 5,
+    "name": "Zain Ali",
+    "email": "zain.ali@example.com",
+    "role": "Viewer"
+  },
+  {
+    "id": 6,
+    "name": "Hina Malik",
+    "email": "hina.m@example.com",
+    "role": "Admin"
+  },
+  {
+    "id": 7,
+    "name": "Usman Tariq",
+    "email": "usman.t@example.com",
+    "role": "Viewer"
+  },
+  {
+    "id": 8,
+    "name": "Nisha Rafi",
+    "email": "nisha.r@example.com",
+    "role": "Editor"
+  },
+  {
+    "id": 9,
+    "name": "Ahmad Shah",
+    "email": "ahmad.s@example.com",
+    "role": "Viewer"
+  },
+  {
+    "id": 10,
+    "name": "Sara Iqbal",
+    "email": "sara.i@example.com",
+    "role": "Pro"
+  }
+]
